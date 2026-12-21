@@ -26,8 +26,27 @@
     h1 em{font-style:normal;color:var(--pink)}
     h2{font-weight:normal;font-size:clamp(27px,7vw,38px);line-height:1.2;color:#ffe8ef;margin:14px 0}
     .lead{font:13px/1.8 Arial,sans-serif;letter-spacing:.6px;color:var(--muted);max-width:390px;margin:0 auto}
-    .visual{position:relative;width:min(100%,390px);aspect-ratio:9/16;max-height:57svh;min-height:310px;margin:22px auto 14px;border-radius:26px;overflow:hidden;background:radial-gradient(ellipse at center,#251729,#050408 72%);border:1px solid #f4bfd31c;box-shadow:0 24px 65px #0008,inset 0 0 45px #f5a4bf0b}
-    .visual video{display:block;width:100%;height:100%;object-fit:contain;background:#050408}
+    .visual {
+  position: relative;
+  width: min(100%, 420px);
+  aspect-ratio: 9 / 16;
+  max-height: 75svh;
+  min-height: 400px;
+  margin: 18px auto 14px;
+  border-radius: 26px;
+  overflow: hidden;
+  background: transparent;
+  border: 1px solid #f4bfd31c;
+  box-shadow: 0 24px 65px #0008, inset 0 0 45px #f5a4bf0b;
+}
+
+.visual video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background: transparent;
+}
     .video-fallback{position:absolute;inset:0;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 44%,#40213a 0%,#100b16 65%,#050408 100%)}
     .video-fallback.off{display:none}
     .bouquet-fallback{position:relative;width:78%;height:72%;filter:drop-shadow(0 16px 24px #0009);animation:float 4.8s ease-in-out infinite}
@@ -58,18 +77,24 @@
     .final-line{font-size:clamp(23px,6vw,34px);color:#ffe5ed;margin:5px 0 8px}
     .final-sub{font:12px/1.8 Arial,sans-serif;color:#cbb8ca;letter-spacing:1px}
     .footer{margin-top:42px;text-align:center;font:9px Arial,sans-serif;letter-spacing:3px;color:#806d80}
-    @media(max-width:390px){main{padding-left:14px;padding-right:14px}.visual{max-height:53svh;min-height:280px;border-radius:20px}.story-card,.letter-card{padding:23px 19px}.story-card p{font-size:15px}.letter-card p{font-size:14px}}
+    @media (max-width: 390px) {
+  .visual {
+    max-height: 72svh;
+    min-height: 360px;
+    border-radius: 20px;
+  }
+}
     @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;scroll-behavior:auto!important;transition:none!important}}
   </style>
 </head>
 <body>
   <div id="stars" aria-hidden="true"></div>
-  <div class="topline">A LITTLE SURPRISE · FROM BARE</div>
+  <div class="topline">A LITTLE SURPRISE</div>
   <main>
     <section class="screen" id="flowerScreen">
       <div class="eyebrow">sebuah kejutan kecil</div>
-      <h1>Hai, <em>Vena.</em></h1>
-      <p class="lead">Ada sesuatu yang ingin aku sampaikan. Tapi sebelum itu, aku punya sesuatu untuk kamu.</p>
+      <h1>aaloo, <em>Vena.</em></h1>
+      <p class="lead">ada sesuatu yang ingin aku omongin ke kamu,  tapi sebelum itu, aku punya sesuatu untuk kamu.</p>
       <div class="visual">
         <video id="flowerVideo" autoplay muted loop playsinline preload="metadata">
           <source src="assets/lily_bouquet_vena.mp4" type="video/mp4">
