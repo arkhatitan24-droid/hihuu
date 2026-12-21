@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#09070d">
+  <meta name="description" content="Sebuah kejutan kecil untuk Vena, dari Bare.">
+  <title>Untuk Vena ♡</title>
+  <style>
+    :root{--bg:#09070d;--panel:#17111d;--pink:#f4a4bd;--rose:#d96d91;--cream:#f8e9e7;--muted:#c4b3c5;--gold:#e8cba8}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;background:var(--bg)}
+    body{margin:0;min-height:100svh;background:radial-gradient(ellipse at 50% 24%,#302039 0%,#17111e 38%,#09070d 78%);color:#fff3f6;font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+    button{font:600 12px Arial,sans-serif;letter-spacing:1.2px;color:#321a27;background:linear-gradient(135deg,#ffd2dc,#d97698);border:1px solid #ffdbe3;border-radius:999px;padding:15px 24px;box-shadow:0 8px 30px #e779a52c;cursor:pointer;transition:transform .2s,filter .2s}
+    button:active{transform:scale(.97)}button:hover{filter:brightness(1.06)}
+    #stars{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+    .star{position:absolute;color:#f7b6cb;opacity:0;animation:drift linear infinite;text-shadow:0 0 13px #ff9fbe}
+    @keyframes drift{0%{transform:translate3d(0,-8vh,0) rotate(0);opacity:0}12%{opacity:.75}85%{opacity:.5}100%{transform:translate3d(var(--shift),108vh,0) rotate(300deg);opacity:0}}
+    .topline{position:relative;z-index:1;padding:23px 18px 0;text-align:center;font:10px Arial,sans-serif;letter-spacing:4px;color:#c9a8bb}
+    main{position:relative;z-index:1;width:min(100%,620px);margin:auto;padding:22px 18px 58px}
+    .screen{text-align:center;animation:appear .8s ease both}
+    .screen[hidden]{display:none}
+    @keyframes appear{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+    .eyebrow{font:10px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin:12px 0}
+    h1{font-weight:normal;font-size:clamp(42px,11vw,66px);line-height:1.05;margin:12px 0;color:#fff0f5;text-shadow:0 0 32px #ef8fb044}
+    h1 em{font-style:normal;color:var(--pink)}
+    h2{font-weight:normal;font-size:clamp(27px,7vw,38px);line-height:1.2;color:#ffe8ef;margin:14px 0}
+    .lead{font:13px/1.8 Arial,sans-serif;letter-spacing:.6px;color:var(--muted);max-width:390px;margin:0 auto}
+    .visual{position:relative;width:min(100%,390px);aspect-ratio:9/16;max-height:57svh;min-height:310px;margin:22px auto 14px;border-radius:26px;overflow:hidden;background:radial-gradient(ellipse at center,#251729,#050408 72%);border:1px solid #f4bfd31c;box-shadow:0 24px 65px #0008,inset 0 0 45px #f5a4bf0b}
+    .visual video{display:block;width:100%;height:100%;object-fit:contain;background:#050408}
+    .video-fallback{position:absolute;inset:0;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 44%,#40213a 0%,#100b16 65%,#050408 100%)}
+    .video-fallback.off{display:none}
+    .bouquet-fallback{position:relative;width:78%;height:72%;filter:drop-shadow(0 16px 24px #0009);animation:float 4.8s ease-in-out infinite}
+    @keyframes float{0%,100%{transform:translateY(2px) rotate(-1deg)}50%{transform:translateY(-9px) rotate(1deg)}}
+    .bouquet-fallback .stems{position:absolute;left:50%;top:38%;width:5px;height:43%;background:linear-gradient(90deg,#23432e,#8baa6b,#1c3828);border-radius:8px;transform-origin:top;box-shadow:-42px 18px 0 -1px #547b4b,42px 18px 0 -1px #547b4b}
+    .bloom{position:absolute;left:50%;top:19%;width:58px;height:68px;transform:translateX(-50%)}
+    .bloom:before,.bloom:after{content:"";position:absolute;inset:0;border-radius:80% 80% 45% 45%;background:linear-gradient(145deg,#ffe2e8,#e9789b 65%,#a93863);box-shadow:0 0 20px #f28eb255}
+    .bloom:after{transform:rotate(55deg) scale(.82);background:linear-gradient(145deg,#ffd5df,#d95e88)}
+    .bloom i{position:absolute;z-index:2;left:17px;top:17px;width:28px;height:45px;border-radius:80%;background:linear-gradient(145deg,#fff0f2,#e75f8c);transform:rotate(-18deg)}
+    .bloom.b2{left:25%;top:29%;transform:translateX(-50%) scale(.75) rotate(-22deg)}
+    .bloom.b3{left:75%;top:28%;transform:translateX(-50%) scale(.8) rotate(20deg)}
+    .bloom.b4{left:37%;top:13%;transform:translateX(-50%) scale(.7) rotate(-12deg)}
+    .bloom.b5{left:65%;top:13%;transform:translateX(-50%) scale(.72) rotate(12deg)}
+    .paper{position:absolute;left:50%;bottom:10%;width:65%;height:31%;transform:translateX(-50%);clip-path:polygon(7% 0,93% 0,67% 100%,33% 100%);background:repeating-linear-gradient(105deg,#8f6b56 0 7px,#d4b18e 7px 13px,#b28b69 13px 17px)}
+    .ribbon{position:absolute;left:50%;bottom:22%;width:68px;height:28px;border:7px solid #e98eaa;border-radius:50%;transform:translateX(-50%)}
+    .heart-fallback svg{width:78%;max-height:78%;filter:drop-shadow(0 0 25px #fa426d88);animation:heartbeat 2s ease-in-out infinite}
+    @keyframes heartbeat{0%,100%{transform:scale(1)}12%{transform:scale(1.045)}24%{transform:scale(1)}36%{transform:scale(1.025)}50%{transform:scale(1)}}
+    .heart-fallback .inside{position:absolute;left:50%;top:48%;transform:translate(-50%,-50%);font:700 clamp(12px,3vw,18px) Arial,sans-serif;letter-spacing:2px;color:#fff0f5;text-shadow:0 0 12px #fff;white-space:nowrap}
+    .micro{font:11px/1.7 Arial,sans-serif;color:#a995aa;letter-spacing:1px;margin:12px auto 20px}
+    .story-card{max-width:480px;margin:28px auto 24px;padding:27px 23px;border:1px solid #f2c3d21c;border-radius:22px;background:linear-gradient(145deg,#211727dd,#100c16ee);box-shadow:0 18px 55px #0005;text-align:left}
+    .story-card p{font-size:16px;line-height:1.9;color:#eadde6;margin:0 0 15px}
+    .story-card p:last-child{margin-bottom:0}
+    .letter-card{max-width:490px;margin:25px auto;padding:28px 24px;background:linear-gradient(145deg,#fff4ee,#f4dce4);color:#58394a;border-radius:22px;box-shadow:0 18px 55px #0007;text-align:left}
+    .letter-card h2{text-align:center;color:#a34f70;font-size:28px;margin:0 0 19px}
+    .letter-card p{font-size:15px;line-height:1.9;margin:0 0 14px}
+    .letter-card .ask{text-align:center;font-size:20px;line-height:1.55;color:#a44768;font-weight:bold;margin:22px 0 5px}
+    .signature{text-align:right!important;color:#8b5b70;margin-top:22px!important}
+    .final-line{font-size:clamp(23px,6vw,34px);color:#ffe5ed;margin:5px 0 8px}
+    .final-sub{font:12px/1.8 Arial,sans-serif;color:#cbb8ca;letter-spacing:1px}
+    .footer{margin-top:42px;text-align:center;font:9px Arial,sans-serif;letter-spacing:3px;color:#806d80}
+    @media(max-width:390px){main{padding-left:14px;padding-right:14px}.visual{max-height:53svh;min-height:280px;border-radius:20px}.story-card,.letter-card{padding:23px 19px}.story-card p{font-size:15px}.letter-card p{font-size:14px}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;scroll-behavior:auto!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <div id="stars" aria-hidden="true"></div>
+  <div class="topline">A LITTLE SURPRISE · FROM BARE</div>
+  <main>
+    <section class="screen" id="flowerScreen">
+      <div class="eyebrow">sebuah kejutan kecil</div>
+      <h1>Hai, <em>Vena.</em></h1>
+      <p class="lead">Ada sesuatu yang ingin aku sampaikan. Tapi sebelum itu, aku punya sesuatu untuk kamu.</p>
+      <div class="visual">
+        <video id="flowerVideo" autoplay muted loop playsinline preload="metadata">
+          <source src="assets/lily_bouquet_vena.mp4" type="video/mp4">
+        </video>
+        <div class="video-fallback" id="flowerFallback" aria-hidden="true">
+          <div class="bouquet-fallback"><div class="stems"></div><div class="bloom"><i></i></div><div class="bloom b2"><i></i></div><div class="bloom b3"><i></i></div><div class="bloom b4"><i></i></div><div class="bloom b5"><i></i></div><div class="paper"></div><div class="ribbon"></div></div>
+        </div>
+      </div>
+      <p class="micro">sedikit bunga, untuk seseorang yang spesial ♡</p>
+      <button type="button" data-next="storyScreen">aku mau lihat ♡</button>
+    </section>
+
+    <section class="screen" id="storyScreen" hidden>
+      <div class="eyebrow">sebelum aku bilang...</div>
+      <h2>Ada hal yang sudah lama ingin aku ceritakan.</h2>
+      <div class="story-card">
+        <p>Aku mungkin nggak selalu pandai menyampaikan sesuatu lewat kata-kata.</p>
+        <p>Tapi aku senang bisa kenal kamu. Hal-hal sederhana kadang terasa lebih berarti, dan tanpa sadar, kamu jadi seseorang yang sering muncul di pikiranku.</p>
+        <p>Aku nggak mau membuat semuanya terdengar berlebihan. Aku cuma ingin jujur tentang apa yang aku rasakan.</p>
+      </div>
+      <button type="button" data-next="letterScreen">lanjut, ya... ♡</button>
+    </section>
+
+    <section class="screen" id="letterScreen" hidden>
+      <div class="eyebrow">ini yang sebenarnya ingin aku bilang</div>
+      <div class="letter-card">
+        <h2>Untuk Vena,</h2>
+        <p>Aku suka sama kamu, aku sayang sama kamu, bahkan mungkin aku cinta sama kamu.</p>
+        <p>Tapi bukan berarti perasaanku selalu indah. Ada kalanya aku marah, kesal, kecewa, bahkan mungkin benci.</p>
+        <p>Aneh, ya? Rasanya seperti gado-gado, banyak rasa yang bercampur jadi satu. Ada manis, pedas, asin, dan sedikit pahit. Tapi justru semuanya saling melengkapi dan membuatnya punya rasa tersendiri.</p>
+        <p>Begitu juga perasaanku. Nggak selalu sempurna, nggak selalu mudah dijelaskan, tapi semuanya nyata.</p>
+        <p>Aku nggak tahu bagaimana akhirnya nanti. Aku cuma ingin kamu tahu satu hal: aku punya perasaan yang lebih dari sekadar suka sama kamu.</p>
+        <p class="ask">Vena, mau nggak jadi pacarnya Bare? ♡</p>
+        <p class="signature">— Bare</p>
+      </div>
+      <p class="micro">apa pun jawabanmu, aku akan menghargainya dengan tulus.</p>
+      <button type="button" data-next="heartScreen">ada satu hal terakhir... ♡</button>
+    </section>
+
+    <section class="screen" id="heartScreen" hidden>
+      <div class="eyebrow">dan satu hal lagi...</div>
+      <h2 class="final-line">I love you, Vena.</h2>
+      <p class="lead">Dalam banyak bahasa, dengan satu perasaan yang sama.</p>
+      <div class="visual">
+        <video id="heartVideo" muted loop playsinline preload="metadata">
+          <source src="assets/love_heart_vena.mp4" type="video/mp4">
+        </video>
+        <div class="video-fallback heart-fallback" id="heartFallback" aria-hidden="true">
+          <svg viewBox="0 0 300 280" role="img" aria-label="Hati merah muda bercahaya"><defs><linearGradient id="heartGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb2c8"/><stop offset=".55" stop-color="#f04476"/><stop offset="1" stop-color="#8e153f"/></linearGradient></defs><path d="M150 258 C125 231 22 157 22 82 C22 5 116 -10 150 58 C184 -10 278 5 278 82 C278 157 175 231 150 258Z" fill="url(#heartGrad)" stroke="#ffc5d5" stroke-width="3"/></svg>
+          <div class="inside">I LOVE YOU</div>
+        </div>
+      </div>
+      <p class="final-sub">— dari Bare, untuk Vena ♡</p>
+    </section>
+    <div class="footer">MADE WITH CARE · 25 DESEMBER</div>
+  </main>
+  <script>
+    const starLayer=document.getElementById('stars');
+    for(let i=0;i<34;i++){
+      const s=document.createElement('span');s.className='star';s.textContent=['✦','·','♡'][i%3];
+      s.style.left=(Math.random()*100)+'%';s.style.fontSize=(8+Math.random()*12)+'px';
+      s.style.animationDuration=(9+Math.random()*12)+'s';s.style.animationDelay=(-Math.random()*18)+'s';
+      s.style.setProperty('--shift',(Math.random()*130-65)+'px');starLayer.appendChild(s);
+    }
+    function setupVideo(videoId,fallbackId){
+      const video=document.getElementById(videoId),fallback=document.getElementById(fallbackId);
+      const showFallback=()=>{video.style.display='none';fallback.classList.remove('off')};
+      video.addEventListener('error',showFallback);
+      video.addEventListener('loadeddata',()=>fallback.classList.add('off'),{once:true});
+      return {video,showFallback};
+    }
+    const flower=setupVideo('flowerVideo','flowerFallback');
+    const heart=setupVideo('heartVideo','heartFallback');
+    document.querySelectorAll('[data-next]').forEach(button=>button.addEventListener('click',()=>{
+      const current=button.closest('.screen');
+      const next=document.getElementById(button.dataset.next);
+      if(current){const v=current.querySelector('video');if(v)v.pause();current.hidden=true;}
+      next.hidden=false;
+      next.scrollIntoView({behavior:'smooth',block:'start'});
+      const nextVideo=next.querySelector('video');
+      if(nextVideo){nextVideo.play().catch(()=>{});}
+    }));
+    flower.video.play().catch(()=>{});
+  </script>
+</body>
+</html>
