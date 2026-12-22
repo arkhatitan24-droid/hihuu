@@ -85,18 +85,18 @@ button:active{transform:scale(.94)}
 // jam lilin boleh ditiup (mengikuti jam HP dia)
 const BUKA='2026-12-25T00:00:00';
 const PAGES=[
- ["aaloo, BAE.","ada sesuatu yang ingin aku omongin ke kamu.","lanjut ♡"],
- ["sebelum aku bilang...","aku memang nggak selalu pinter nyampaiin sesuatu lewat kata-kata. tapi aku senang bisa kenal kamu. hal-hal sederhana kadang terasa lebih berarti, dan tanpa sadar, kamu jadi seseorang yang sering muncul di pikiranku.","lanjut, ya... ♡","ketik"],
+ ["aaloo, baee.","ada sesuatu yang ingin aku omongin ke kamu.","lanjut ♡"],
+ ["sebelum aku bilang...","aku memang gak pinter nyampaiin sesuatu sihhhh. tapi aku senang bisa kenal kamu hehee..... hal hal sederhana kadang terasa lebih berarti, dan tanpa sadar, kamu jadi seseorang yang sering muncul di pikiranku.","lanjut, ya... ♡","ketik"],
  ["lampion kita","geser koreknya ke lampion, satu-satu.","lanjut ♡","lentera"],
  ["gado-gado rasa","perasaanku itu banyak rasa. masukin bumbunya satu-satu ke cobek.","lanjut ♡","gado"],
- ["untuk Vena,","aku suka sama kamu, aku sayang sama kamu, dan aku juga cinta sama kamu.<br><br>perasaanku ke kamu nggak selalu sempurna, dan nggak selalu mudah dijelaskan, tapi semuanya nyata.<br><br>aku nggak tau bagaimana akhirnya nanti. aku cuma ingin kamu tahu: aku punya perasaan yang lebih dari sekadar suka sama kamu.","terus? ♡"],
- ["BAE, mau nggak jadi pacarku?","tahan hatinya sampai penuh kalau jawabanmu mau.","","tahan"],
+ ["untuk Vena,","aku suka sama kamu, aku sayang sama kamu, dan aku juga cinta sama kamu.<br><br>perasaanku ke kamu ndk selalu sempurna, dan nggak selalu mudah dijelaskan, tapi semuanya nyata.<br><br>aku nggak tau bagaimana akhirnya nanti. aku cuma ingin kamu tahu: aku punya perasaan yang lebih dari sekadar suka sama kamu.","terus? ♡"],
+ ["baee??, mau nggak jadi pacarku?","tahan hatinya sampai penuh kalau jawabanmu mau.","","tahan"],
  ["tiket resmi kita","","simpan dulu (screenshot), lalu lanjut ♡","tiket"],
  ["I love you, BAE.","dari aku untukmu ♡","baca ulang ↺"]
 ];
 const ALASAN=["kamu nggak menelan semua informasi mentah-mentah.","kamu baik banget ke siapa pun. waktu aku sakit dan banyak ngeluh, tiba-tiba kamu kirimin aku obat.","waktu aku kasih tahu semua sifatku, baik dan buruknya, kamu tetap ada di sisiku."];
-const LENTERA=["awal kenal: gara-gara kamu sayang banget sama kucingmu, si Tom, lalu kamu order gambar di aku.","ingat nggak, malam itu kita ngobrol lama banget, ngomongin apa aja.","pertama ketemu kita agak canggung, tapi itu yang paling aku kangenin sampai sekarang. semoga aku bisa selalu di samping kamu.","sleep call pertama, kita sama-sama belum berani nunjukin posisi masing-masing.","video call tapi banyak diamnya, kadang malah ngobrol lewat chat. lucu, tapi itu yang bikin hidupku lebih berwarna."];
-const RASA=[["manis","waktu kamu muji aku, dan waktu aku lihat kamu senang dan senyum. aku ikut senyum."],["pedas","waktu kita sama-sama nggak mau ngalah: \"kamu nggak salah, aku yang salah.\" lucu sih."],["asin","siapa sangka, urusan kucing dan pesanan gambar bisa sampai video call diam-diaman begini."],["pahit","kita LDR, jauh, kadang sibuk dan jarang ada waktu. yang aku takutin kita pisah. makanya aku mau terus jaga kita."]];
+const LENTERA=["awal kenal: gara-gara kamu sayang banget sama kucingmu, si Tom, lalu kamu order gambar di aku, mungkin kalo gak ada tom kita gak ketemu.","ingat nggak, malam itu kita ngobrol lama banget, ngomongin apa aja, entah lah kalo aku baca lagi malu dan agak gimana gitu sihh.","pertama ketemu kita agak canggung, tapi itu yang paling aku kangenin sampai sekarang. semoga aku bisa selalu di samping kamu.","sleep call pertama, kita sama sama belum berani nunjukin muka kia, dan sekranag mungkin kuranggg gitu rasanya kalo gk vc dan liat muka imut mu itu saat boboo hehee...","video call tapi banyak diamnya, kadang malah ngobrol lewat chat. lucu yaa, tapi itu yang bikin hidupku lebih berwarna."];
+const RASA=[["manis","waktu kamu muji aku, dan waktu aku lihat kamu senang dan senyum. aku ikut senyum."],["pedas","waktu kita sama-sama nggak mau ngalah: \"kamu nggak salah, aku yang salah.\" lucu sih hahaa."],["asin","kadangg kamuu agak agak yaa.. tapi yasudah, emang akunya yang pemalu sihh, aku ndak permasalahin itu juga yaa karna itu manusiawi."],["pahit","kita LDR, jauhh bangett, kadang sibuk dan jarang ada waktu. yang aku takutin kita pisah. makanya aku mau terus jaga kita."]];
 const $=id=>document.getElementById(id),R=(a,b)=>a+Math.random()*(b-a),wait=(f,t)=>timers.push(setTimeout(f,t));
 let timers=[],page=0;
 
@@ -326,7 +326,7 @@ function show(n){
    requestAnimationFrame(f)};
   e.onpointerdown=ev=>{down=true;e.setPointerCapture(ev.pointerId)};e.onpointerup=e.onpointercancel=()=>down=false;e.oncontextmenu=ev=>ev.preventDefault();f();
  }
- if(type==='tiket')w.innerHTML='<div class="tiket"><small>25 Desember 2026</small><b>resmi pacaran ♡</b><span>penumpang: BAE dan aku</span><span>rute: LDR menuju selalu bersama</span><span>berlaku: tanpa batas</span></div>';
+ if(type==='tiket')w.innerHTML='<div class="tiket"><small>25 Desember 2026</small><b>resmi pacaran ♡</b><span>penumpang: kamu  dan aku</span><span>rute: LDR menuju selalu bersama</span><span>berlaku: tanpa batas</span></div>';
 }
 
 // ---- hati dari banyak bahasa ----
